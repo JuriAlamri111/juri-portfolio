@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juri Alamri | Software Engineering Student</title>
+<meta name="claude:search" content="Colorful pastel portfolio of Juri Alamri, a Software Engineering student at Prince Muqrin University in Madinah seeking a cooperative training placement. Animated illustrations for her projects: AI Procurement OS capstone (in progress), SPMCS and a Java train reservation app. Skills, certificates and contact links. Also known as a student or coop portfolio.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF8FF;--surface:#FFFFFF;--ink:#2B2250;--muted:#5E5780;--accent:#7B61FF;--line:#E3DCF5;--c1:#E9E1FF;--c2:#D5F5E8;--c3:#FFE0D3;--c4:#D8EEFF;--c5:#FFF3C4;--c6:#FFD9EC;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171329;--surface:#221C3D;--ink:#F1ECFF;--muted:#B5ADD6;--accent:#A794FF;--line:#352D5C;--c1:#2E2559;--c2:#17413A;--c3:#4A2E2E;--c4:#1B3857;--c5:#4A4224;--c6:#4B2640}}
+:root[data-theme="dark"]{--bg:#171329;--surface:#221C3D;--ink:#F1ECFF;--muted:#B5ADD6;--accent:#A794FF;--line:#352D5C;--c1:#2E2559;--c2:#17413A;--c3:#4A2E2E;--c4:#1B3857;--c5:#4A4224;--c6:#4B2640}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+a{color:var(--accent);font-weight:600}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:12px}
+.top b{font:800 20px 'Bricolage Grotesque',sans-serif}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500}
+.blob{position:absolute;border-radius:50%;filter:blur(8px);opacity:.9;z-index:-1;animation:float 9s ease-in-out infinite}
+.b1{width:260px;height:260px;background:var(--c6);top:20px;right:-40px}
+.b2{width:200px;height:200px;background:var(--c2);top:300px;left:-60px;animation-delay:-3s}
+.b3{width:150px;height:150px;background:var(--c5);top:120px;left:42%;animation-delay:-6s}
+@keyframes float{50%{transform:translateY(-26px) scale(1.06)}}
+.hero{padding:48px 0 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+h1{font:800 clamp(42px,8vw,84px)/1 'Bricolage Grotesque',sans-serif;margin:0 0 20px;letter-spacing:-.02em}
+.lead{font-size:20px;max-width:34ch;color:var(--muted);margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink);transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.flow{background:var(--c1);border-radius:28px;padding:24px}
+.flow h2{font:700 15px 'Bricolage Grotesque',sans-serif;margin:0 0 14px;color:var(--muted)}
+.step{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:14px;background:var(--surface);margin-bottom:10px;font-weight:500}
+.step:nth-child(3){background:var(--c2)}.step:nth-child(4){background:var(--c3)}.step:nth-child(5){background:var(--c5);margin:0}
+.step i{font-style:normal;font:800 14px 'Bricolage Grotesque',sans-serif;width:28px;height:28px;border-radius:50%;background:var(--c4);display:grid;place-items:center;flex:none}
+section{padding:64px 0}
+h2.sec{font:800 clamp(30px,5vw,44px)/1.1 'Bricolage Grotesque',sans-serif;margin:0 0 32px}
+.about{max-width:62ch;font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:32px 0 0}
+.facts div{border-radius:18px;padding:16px 18px}
+.facts div:nth-child(1){background:var(--c1)}.facts div:nth-child(2){background:var(--c2)}.facts div:nth-child(3){background:var(--c3)}.facts div:nth-child(4){background:var(--c4)}.facts div:nth-child(5){background:var(--c5)}
+.facts dt{font-size:14px;color:var(--muted);font-weight:600}.facts dd{margin:0;font-weight:600}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-bottom:40px;border-radius:32px;padding:32px}
+.proj:nth-of-type(1){background:var(--c1)}.proj:nth-of-type(2){background:var(--c4)}.proj:nth-of-type(3){background:var(--c6)}
+.proj:nth-of-type(even) .art{order:2}
+.proj h3{font:800 28px/1.15 'Bricolage Grotesque',sans-serif;margin:0 0 6px}
+.meta{color:var(--muted);font-size:15px;margin:0 0 12px}
+.proj p{margin:0 0 12px;max-width:60ch}
+.badge{display:inline-block;background:var(--c5);color:var(--ink);font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:10px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+.tags{display:flex;gap:8px;flex-wrap:wrap;padding:0;margin:14px 0 0;list-style:none}
+.tags li{background:var(--surface);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500}
+.art svg{width:100%;height:auto;display:block}
+.art text{font:600 12px Figtree,sans-serif;fill:var(--ink)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{border-radius:24px;padding:24px}
+.card:nth-child(1){background:var(--c2)}.card:nth-child(2){background:var(--c3)}.card:nth-child(3){background:var(--c4)}.card:nth-child(4){background:var(--c6)}.card:nth-child(5){background:var(--c5)}
+.card h3{font:700 20px 'Bricolage Grotesque',sans-serif;margin:0 0 10px}.card ul{margin:0;padding-left:20px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:18px 20px;border-radius:18px;background:var(--surface);margin-bottom:12px;flex-wrap:wrap;border:1px solid var(--line)}
+.row span:last-child{color:var(--muted)}
+.contact p{font-size:20px;max-width:44ch}
+footer{padding:32px 0 48px;color:var(--muted);font-size:15px}
+.ucards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.ucard{border-radius:28px;padding:24px}.ucard:nth-child(1){background:var(--c2)}.ucard:nth-child(2){background:var(--c3)}.ucard:nth-child(3){background:var(--c4)}.ucard:nth-child(4){background:var(--c6)}.ucard:nth-child(5){background:var(--c5)}.ucard:nth-child(6){background:var(--c1)}.ucard{transition:transform .3s}.ucard:hover{transform:translateY(-8px) rotate(-1deg)}@media (prefers-reduced-motion:reduce){.dot{display:none}}.ucard h3{font:800 22px 'Bricolage Grotesque',sans-serif;margin:0 0 4px}.ucard p{margin:0 0 14px;color:var(--muted);font-size:15px}.ucard svg{width:100%;height:auto;display:block}.ucard text{font:600 12px Figtree,sans-serif;fill:var(--ink)}
+.pal{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:10px;background:#fff;color:#2B2250;border-radius:999px;padding:8px 16px;box-shadow:0 8px 30px rgba(80,60,140,.22);font:600 14px Figtree,sans-serif;max-width:calc(100% - 24px)}.pal button{width:32px;height:32px;border-radius:50%;border:3px solid #fff;cursor:pointer;box-shadow:0 0 0 2px #D9D2EE;transition:transform .2s;flex:none}.pal button:hover{transform:scale(1.15)}.pal button[aria-pressed="true"]{box-shadow:0 0 0 3px #2B2250}.pal span{white-space:nowrap}
+.fun{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}.fcard{border-radius:28px;padding:26px;transition:transform .3s}.fcard:nth-child(1){background:var(--c6)}.fcard:nth-child(2){background:var(--c4)}.fcard:nth-child(3){background:var(--c5)}.fcard:nth-child(4){background:var(--c2)}.fcard:hover{transform:translateY(-8px) rotate(1.5deg)}.fcard .em{font-size:44px;line-height:1;display:inline-block;animation:wig 3.5s ease-in-out infinite}.fcard:nth-child(2) .em{animation-delay:-1s}.fcard:nth-child(3) .em{animation-delay:-2s}.fcard:nth-child(4) .em{animation-delay:-2.7s}@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-10deg) scale(1.1)}75%{transform:rotate(10deg) scale(1.1)}}.fcard h3{font:800 21px/1.2 'Bricolage Grotesque',sans-serif;margin:14px 0 8px}.fcard p{margin:0}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(40px) scale(.97);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.art.rv{transform:translateY(50px) rotate(-3deg) scale(.9)}
+.art.rv.in{transform:none}
+/* svg animations start when visible */
+.dash{stroke-dasharray:7 7;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+.bob{animation:float 5s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);transition:transform 1.4s ease .4s}
+.in .grow{transform:scaleX(1)}
+.drive{animation:drive 6s ease-in-out infinite alternate}
+@keyframes drive{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:760px){.hero,.proj{grid-template-columns:1fr}.proj:nth-of-type(even) .art{order:0}nav a{margin:0 16px 0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.grow{transform:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>.lang{font:600 15px Figtree,Tajawal,sans-serif;border:2px solid var(--ink);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 18px;cursor:pointer}
+html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] b,html[lang=ar] .lang,html[lang=ar] .btn{font-family:Tajawal,sans-serif}
+html[lang=ar] *{letter-spacing:0!important}html[lang=ar] h1{line-height:1.3}html[lang=ar] svg{direction:ltr}
+html[dir=rtl] nav a{margin:0 20px 0 0}html[dir=rtl] .card ul{padding:0 20px 0 0}html[dir=rtl] .art text{font-family:Tajawal,sans-serif}</style>
+</head>
+<body>
+<div class="wrap">
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<header class="top"><b>Juri Alamri</b>
+<nav><a href="#projects">Projects</a><a href="#diagrams">Diagrams</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#fun">Fun facts</a><a href="#contact">Contact</a></nav><button type="button" class="lang" id="lang">عربي</button></header>
+<main>
+<div class="hero">
+<div class="rv">
+<h1>I turn requirements into working systems.</h1>
+<p class="lead">Software Engineering student looking for a cooperative training placement in business intelligence, data analysis, or system analysis.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="flow rv" aria-label="How I work">
+<h2>How I work on a project</h2>
+<div class="step"><i>1</i>Gather and write the requirements</div>
+<div class="step"><i>2</i>Model the system in UML</div>
+<div class="step"><i>3</i>Design the data and workflow</div>
+<div class="step"><i>4</i>Check the result against the requirements</div>
+</div>
+</div>
+
+<section id="about" class="rv">
+<h2 class="sec">About me</h2>
+<p class="about">I study Software Engineering at Prince Muqrin University. I enjoy analyzing problems, organizing information, and turning requirements into structured solutions. My coursework covers Power BI, SQL, MySQL, UML diagrams, and software requirements documentation.</p>
+<dl class="facts">
+<div><dt>University</dt><dd>Prince Muqrin bin Abdulaziz University</dd></div>
+<div><dt>Major</dt><dd>Software Engineering</dd></div>
+<div><dt>Graduation</dt><dd>2027</dd></div>
+<div><dt>Location</dt><dd>Al Madinah, Saudi Arabia</dd></div>
+<div><dt>Training period</dt><dd>17 Jan to 18 Aug 2027, 500 hours</dd></div>
+</dl>
+</section>
+
+<section id="projects">
+<h2 class="sec rv">Projects</h2>
+
+<article class="proj rv">
+<div class="art rv">
+<svg viewBox="0 0 480 280" role="img" aria-label="Procurement workflow from purchase request to purchase order">
+<g fill="none" stroke="var(--accent)" stroke-width="3" class="dash"><path d="M150 60H190M310 60H350M240 100V140M240 180V200M190 220H150"/><path d="M390 100V190M390 220H350"/></g>
+<g>
+<rect x="30" y="35" width="120" height="50" rx="16" fill="var(--c6)"/><text x="90" y="65" text-anchor="middle">Purchase request</text>
+<rect x="190" y="35" width="120" height="50" rx="16" fill="var(--c5)"/><text x="250" y="65" text-anchor="middle">AI checks it</text>
+<rect x="350" y="35" width="100" height="50" rx="16" fill="var(--c2)"/><text x="400" y="65" text-anchor="middle">Suppliers</text>
+<rect x="30" y="195" width="120" height="50" rx="16" fill="var(--c3)"/><text x="90" y="225" text-anchor="middle">Purchase order</text>
+<rect x="190" y="195" width="120" height="50" rx="16" fill="var(--c2)"/><text x="250" y="225" text-anchor="middle">Manager approves</text>
+<rect x="350" y="195" width="100" height="50" rx="16" fill="var(--c4)"/><text x="400" y="225" text-anchor="middle">Staff verify</text>
+</g>
+<g class="bob"><circle cx="240" cy="135" r="22" fill="var(--surface)"/><g class="spin"><path d="M240 120l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="var(--accent)"/></g></g>
+</svg></div>
+<div>
+<span class="badge">Currently working on it</span>
+<h3>AI Procurement OS</h3><p class="meta">SE491 Capstone, team project with two teammates</p>
+<p>My team and I are building a web-based MVP that follows procurement from purchase request to approved purchase order. AI helps find missing request details, match suppliers, and extract quotation data. Procurement staff verify the extracted values, and a manager approves the final choice.</p>
+<p>So far, we have written the requirements (25 functional and 12 non-functional) and drawn the use case, activity, sequence, and class diagrams. We split the work into sprints and track it in Jira. My part includes the use case diagram and its descriptions.</p>
+<ul class="tags"><li>Requirements</li><li>UML</li><li>System analysis</li><li>Agile Scrum</li><li>Jira</li></ul>
+</div>
+</article>
+
+<article class="proj rv">
+<div class="art rv">
+<svg viewBox="0 0 480 280" role="img" aria-label="Dashboard with project progress bars">
+<rect x="20" y="20" width="440" height="240" rx="22" fill="var(--surface)"/>
+<rect x="20" y="20" width="440" height="40" rx="22" fill="var(--c1)"/><circle cx="46" cy="40" r="6" fill="var(--c6)"/><circle cx="66" cy="40" r="6" fill="var(--c5)"/><circle cx="86" cy="40" r="6" fill="var(--c2)"/>
+<g class="bob"><rect x="40" y="80" width="120" height="56" rx="14" fill="var(--c2)"/><text x="100" y="104" text-anchor="middle">Active projects</text><text x="100" y="124" text-anchor="middle">3</text></g>
+<g class="bob" style="animation-delay:-1.5s"><rect x="180" y="80" width="120" height="56" rx="14" fill="var(--c3)"/><text x="240" y="104" text-anchor="middle">Pending tasks</text><text x="240" y="124" text-anchor="middle">5</text></g>
+<g class="bob" style="animation-delay:-3s"><rect x="320" y="80" width="120" height="56" rx="14" fill="var(--c5)"/><text x="380" y="104" text-anchor="middle">Team members</text><text x="380" y="124" text-anchor="middle">8</text></g>
+<text x="40" y="170">Project Management System</text><rect x="40" y="180" width="400" height="12" rx="6" fill="var(--line)"/><rect class="grow" x="40" y="180" width="260" height="12" rx="6" fill="var(--accent)"/>
+<text x="40" y="218">Data Analysis</text><rect x="40" y="228" width="400" height="12" rx="6" fill="var(--line)"/><rect class="grow" x="40" y="228" width="180" height="12" rx="6" fill="#4FC3A1"/>
+</svg></div>
+<div>
+<h3>SPMCS</h3><p class="meta">Student Project Management and Collaboration System, SE-262, Spring 2025</p>
+<p>My teammate and I wrote a vision document for a platform that helps students, faculty, and administrators at the university manage academic projects, tasks, documents, and reports.</p>
+<p>Together we covered the problem statement, stakeholders, context diagram, use cases, requirements, class, activity, and sequence diagrams, plus interface mockups in HTML and CSS.</p>
+<ul class="tags"><li>Vision document</li><li>Use cases</li><li>UML</li><li>HTML and CSS</li></ul>
+</div>
+</article>
+
+<article class="proj rv">
+<div class="art rv">
+<svg viewBox="0 0 480 280" role="img" aria-label="Train moving along a track with seat buttons">
+<rect x="20" y="20" width="440" height="240" rx="22" fill="var(--surface)"/>
+<g class="drive"><rect x="90" y="90" width="260" height="80" rx="30" fill="var(--c4)"/><rect x="330" y="105" width="50" height="65" rx="24" fill="var(--c1)"/>
+<rect x="110" y="106" width="44" height="30" rx="8" fill="var(--surface)"/><rect x="166" y="106" width="44" height="30" rx="8" fill="var(--surface)"/><rect x="222" y="106" width="44" height="30" rx="8" fill="var(--surface)"/><rect x="278" y="106" width="44" height="30" rx="8" fill="var(--surface)"/>
+<circle cx="140" cy="176" r="12" fill="var(--c3)"/><circle cx="220" cy="176" r="12" fill="var(--c3)"/><circle cx="300" cy="176" r="12" fill="var(--c3)"/></g>
+<path d="M40 196H440" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+<rect x="110" y="214" width="80" height="30" rx="15" fill="var(--c5)"/><text x="150" y="234" text-anchor="middle">Window</text>
+<rect x="200" y="214" width="80" height="30" rx="15" fill="var(--c2)"/><text x="240" y="234" text-anchor="middle">Aisle</text>
+<rect x="290" y="214" width="80" height="30" rx="15" fill="var(--c6)"/><text x="330" y="234" text-anchor="middle">Exit</text>
+</svg></div>
+<div>
+<h3>Train Reservation System</h3><p class="meta">CS112, group project of four, 2024</p>
+<p>My team of four and I built a Java desktop app with a Swing interface where a user picks a window or aisle seat and receives a boarding pass. The ticket model uses inheritance, with guest and business ticket types built on a base Ticket class.</p>
+<ul class="tags"><li>Java</li><li>Swing GUI</li><li>Object-oriented design</li></ul>
+</div>
+</article>
+</section>
+
+<section id="diagrams">
+<h2 class="sec rv">Peek inside our diagrams ✨</h2>
+<div class="ucards">
+<div class="ucard rv"><h3>Use case diagram</h3><p>AI Procurement OS, simplified and redrawn from our capstone report.</p>
+<svg viewBox="0 0 480 300" role="img" aria-label="Use case diagram with three users and an AI service">
+<g stroke="var(--accent)" stroke-width="2" fill="none" class="dash"><path d="M62 60L150 50M62 150L150 115M62 150L150 180M62 240L150 245M418 150L330 50M418 150L330 115M418 150L330 180"/></g>
+<g fill="var(--surface)"><circle cx="40" cy="60" r="20"/><circle cx="40" cy="150" r="20"/><circle cx="40" cy="240" r="20"/><circle cx="440" cy="150" r="20"/></g>
+<text x="40" y="96" text-anchor="middle">Employee</text><text x="40" y="186" text-anchor="middle">Staff</text><text x="40" y="276" text-anchor="middle">Manager</text><text x="440" y="186" text-anchor="middle">AI Service</text>
+<g class="bob"><ellipse cx="240" cy="50" rx="90" ry="24" fill="var(--c6)"/><text x="240" y="54" text-anchor="middle">Create purchase request</text></g>
+<g class="bob" style="animation-delay:-1s"><ellipse cx="240" cy="115" rx="90" ry="24" fill="var(--c5)"/><text x="240" y="119" text-anchor="middle">Verify extracted data</text></g>
+<g class="bob" style="animation-delay:-2s"><ellipse cx="240" cy="180" rx="90" ry="24" fill="var(--c4)"/><text x="240" y="184" text-anchor="middle">Compare offers</text></g>
+<g class="bob" style="animation-delay:-3s"><ellipse cx="240" cy="245" rx="90" ry="24" fill="var(--c1)"/><text x="240" y="249" text-anchor="middle">Approve or reject</text></g>
+</svg></div>
+<div class="ucard rv"><h3>Class diagram</h3><p>SPMCS, simplified and redrawn from our vision document.</p>
+<svg viewBox="0 0 480 300" role="img" aria-label="Class diagram with User, Student, Faculty, Admin, Project, Task and Document">
+<g stroke="var(--accent)" stroke-width="2" fill="none" class="dash"><path d="M240 64V84M80 84H400M80 84V110M240 84V110M400 84V110M80 150V230M130 235H190M290 235H350"/></g>
+<g class="bob"><rect x="190" y="20" width="100" height="44" rx="12" fill="var(--c1)"/><text x="240" y="47" text-anchor="middle">User</text></g>
+<rect x="30" y="110" width="100" height="40" rx="12" fill="var(--c6)"/><text x="80" y="135" text-anchor="middle">Student</text>
+<rect x="190" y="110" width="100" height="40" rx="12" fill="var(--c5)"/><text x="240" y="135" text-anchor="middle">Faculty</text>
+<rect x="350" y="110" width="100" height="40" rx="12" fill="var(--c4)"/><text x="400" y="135" text-anchor="middle">Admin</text>
+<g class="bob" style="animation-delay:-2s"><rect x="190" y="212" width="100" height="46" rx="12" fill="var(--c2)"/><text x="240" y="240" text-anchor="middle">Project</text></g>
+<rect x="30" y="230" width="100" height="40" rx="12" fill="var(--c3)"/><text x="80" y="255" text-anchor="middle">Task</text>
+<rect x="350" y="214" width="100" height="40" rx="12" fill="var(--c1)"/><text x="400" y="239" text-anchor="middle">Document</text>
+</svg></div>
+<div class="ucard rv"><h3>🔍 Verify the data</h3><p>AI Procurement OS activity diagram. Watch a quotation travel until it is verified.</p>
+<svg viewBox="0 0 480 300" role="img" aria-label="Activity diagram for verifying extracted quotation data">
+<g stroke="var(--accent)" stroke-width="2" fill="none" class="dash"><path d="M150 50H180M300 50H330M390 70V120M390 160V210M330 230H300"/></g>
+<rect x="30" y="30" width="120" height="40" rx="14" fill="var(--c6)"/><text x="90" y="54" text-anchor="middle">Upload quotation</text>
+<rect x="180" y="30" width="120" height="40" rx="14" fill="var(--c5)"/><text x="240" y="54" text-anchor="middle">AI extracts data</text>
+<rect x="330" y="30" width="120" height="40" rx="14" fill="var(--c4)"/><text x="390" y="54" text-anchor="middle">Review values</text>
+<rect x="330" y="120" width="120" height="40" rx="14" fill="var(--c3)"/><text x="390" y="144" text-anchor="middle">Fix wrong values</text>
+<rect x="330" y="210" width="120" height="40" rx="14" fill="var(--c1)"/><text x="390" y="234" text-anchor="middle">Confirm</text>
+<g class="bob"><rect x="180" y="210" width="120" height="40" rx="14" fill="#8FE0BE"/><text x="240" y="234" text-anchor="middle">Verified ✓</text></g>
+<circle class="dot" r="7" fill="var(--accent)"><animateMotion dur="6s" repeatCount="indefinite" path="M90 50H240H390V140V230H240"/></circle>
+</svg></div>
+<div class="ucard rv"><h3>🔐 Login story</h3><p>SPMCS sequence diagram. Follow the message from the student to the database and back.</p>
+<svg viewBox="0 0 480 300" role="img" aria-label="Sequence diagram of user login">
+<g stroke="var(--line)" stroke-width="2" stroke-dasharray="4 6"><path d="M60 60V290M180 60V290M300 60V290M420 60V290"/></g>
+<rect x="15" y="20" width="90" height="40" rx="12" fill="var(--c6)"/><text x="60" y="44" text-anchor="middle">Student</text>
+<rect x="135" y="20" width="90" height="40" rx="12" fill="var(--c5)"/><text x="180" y="44" text-anchor="middle">Login page</text>
+<rect x="255" y="20" width="90" height="40" rx="12" fill="var(--c2)"/><text x="300" y="44" text-anchor="middle">Auth</text>
+<rect x="375" y="20" width="90" height="40" rx="12" fill="var(--c1)"/><text x="420" y="44" text-anchor="middle">Database</text>
+<g stroke="var(--accent)" stroke-width="2" fill="none" class="dash"><path d="M60 100H180M180 140H300M300 180H420M420 220H300M180 260H60"/></g>
+<text x="120" y="92" text-anchor="middle">email, password</text><text x="240" y="132" text-anchor="middle">validate</text><text x="360" y="172" text-anchor="middle">query user</text><text x="360" y="212" text-anchor="middle">user data</text><text x="120" y="252" text-anchor="middle">dashboard 🎉</text>
+<circle class="dot" r="7" fill="var(--accent)"><animateMotion dur="6s" repeatCount="indefinite" path="M60 100H180V140H300V180H420V220H300V260H60"/></circle>
+</svg></div>
+<div class="ucard rv"><h3>🌍 Big picture</h3><p>SPMCS context diagram. Everyone who talks to the system.</p>
+<svg viewBox="0 0 480 300" role="img" aria-label="Context diagram with students, supervisors and admins around SPMCS">
+<g stroke="var(--accent)" stroke-width="2" fill="none" class="dash"><path d="M120 150H175M360 150H305M240 235V195"/></g>
+<g class="bob"><ellipse cx="240" cy="150" rx="70" ry="45" fill="var(--c2)"/><text x="240" y="155" text-anchor="middle">SPMCS</text></g>
+<rect x="20" y="125" width="100" height="50" rx="16" fill="var(--c6)"/><text x="70" y="148" text-anchor="middle">Students</text><text x="70" y="164" text-anchor="middle">manage tasks</text>
+<rect x="360" y="125" width="100" height="50" rx="16" fill="var(--c5)"/><text x="410" y="148" text-anchor="middle">Supervisors</text><text x="410" y="164" text-anchor="middle">give feedback</text>
+<rect x="190" y="235" width="100" height="50" rx="16" fill="var(--c4)"/><text x="240" y="258" text-anchor="middle">Admins</text><text x="240" y="274" text-anchor="middle">control access</text>
+<circle class="dot" r="6" fill="var(--accent)"><animateMotion dur="3s" repeatCount="indefinite" path="M120 150H175"/></circle>
+<circle class="dot" r="6" fill="var(--accent)"><animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M360 150H305"/></circle>
+<circle class="dot" r="6" fill="var(--accent)"><animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M240 235V195"/></circle>
+</svg></div>
+<div class="ucard rv"><h3>⚡ Two checks at once</h3><p>SPMCS activity diagram. Reports are checked in parallel before they are saved.</p>
+<svg viewBox="0 0 480 300" role="img" aria-label="Activity diagram with parallel report validation">
+<g stroke="var(--accent)" stroke-width="2" fill="none" class="dash"><path d="M240 56V75M135 75V95M345 75V95M135 131V155M345 131V155M240 155V170M190 195H110V250M290 195H370V250"/></g>
+<g stroke="var(--ink)" stroke-width="5" stroke-linecap="round"><path d="M90 75H390M90 155H390"/></g>
+<rect x="180" y="20" width="120" height="36" rx="14" fill="var(--c6)"/><text x="240" y="43" text-anchor="middle">Student uploads</text>
+<rect x="70" y="95" width="130" height="36" rx="14" fill="var(--c5)"/><text x="135" y="118" text-anchor="middle">Plagiarism check</text>
+<rect x="280" y="95" width="130" height="36" rx="14" fill="var(--c4)"/><text x="345" y="118" text-anchor="middle">File size check</text>
+<g class="bob"><polygon points="240,170 290,195 240,220 190,195" fill="var(--c1)"/><text x="240" y="199" text-anchor="middle">All passed?</text></g>
+<text x="150" y="188" text-anchor="middle">yes</text><text x="330" y="188" text-anchor="middle">no</text>
+<rect x="40" y="250" width="140" height="36" rx="14" fill="#8FE0BE"/><text x="110" y="273" text-anchor="middle">Save and notify 🎉</text>
+<rect x="300" y="250" width="140" height="36" rx="14" fill="var(--c3)"/><text x="370" y="273" text-anchor="middle">Show errors</text>
+<circle class="dot" r="7" fill="var(--accent)"><animateMotion dur="5s" repeatCount="indefinite" path="M240 40V75H135V155H240V195H110V250"/></circle>
+</svg></div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="sec rv">Skills</h2>
+<div class="skills">
+<div class="card rv"><h3>Data and analysis</h3><ul><li>Microsoft Power BI</li><li>SQL and MySQL</li><li>Database design</li><li>Data analysis</li></ul></div>
+<div class="card rv"><h3>Analysis and design</h3><ul><li>Requirements analysis</li><li>Software requirements specification</li><li>UML diagrams</li><li>Jira</li></ul></div>
+<div class="card rv"><h3>Programming</h3><ul><li>Python</li><li>Java</li></ul></div>
+<div class="card rv"><h3>Working with others</h3><ul><li>Analytical thinking and problem solving</li><li>Teamwork and communication</li><li>Documentation and organization</li><li>Time management</li></ul></div>
+<div class="card rv"><h3>Languages</h3><ul><li>Arabic, native</li><li>English, good</li></ul></div>
+</div>
+</section>
+
+<section id="certificates">
+<h2 class="sec rv">Certificates</h2>
+<div class="row rv"><span>PCAP: Programming Essentials in Python, Cisco Networking Academy</span><span>December 2023</span></div>
+<div class="row rv"><span>Introduction to Artificial Intelligence workshop, Madinah Artificial Intelligence Alliance (MAIA)</span><span>October 2026</span></div>
+</section>
+
+<section id="fun">
+<h2 class="sec rv">A few fun facts about me ✨</h2>
+<div class="fun">
+<div class="fcard rv"><span class="em" aria-hidden="true">🎮</span><h3>Game maker in training</h3><p>I want to try designing games in Unity. Next on my list: a bootcamp or course to learn how to build Roblox maps.</p></div>
+<div class="fcard rv" style="transition-delay:.1s"><span class="em" aria-hidden="true">💻</span><h3>Me and my laptop</h3><p>My laptop comes with me everywhere, and it keeps up with my workload without complaining.</p></div>
+<div class="fcard rv" style="transition-delay:.2s"><span class="em" aria-hidden="true">📏</span><h3>Ruler-straight lines</h3><p>I am picky about diagrams. Every line has to be neat, as if I drew it with a ruler.</p></div>
+<div class="fcard rv" style="transition-delay:.3s"><span class="em" aria-hidden="true">📊</span><h3>Power BI is my playground</h3><p>I love choosing the colors and arranging a dashboard until everything sits just right.</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact rv">
+<h2 class="sec">Contact</h2>
+<p>I am applying for a cooperative training placement for 2027. Email me or find me online.</p>
+<div class="btns">
+<a class="btn main" href="mailto:jorryyalamri@hotmail.com">jorryyalamri@hotmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/juri-albulihshi-0b4994333">LinkedIn</a>
+<a class="btn" href="https://github.com/JuriAlamri111">GitHub</a>
+</div>
+</section>
+</main>
+<footer>Juri Alamri, Al Madinah, Saudi Arabia</footer>
+</div>
+
+<script>
+(function(){
+var P=[['Sky','#F6FBFF','#3FA7E0','#DCEFFF','#D7F5EE','#E3F2FD','#CDEFF7','#E6F7F1','#D9E8FF'],
+['Aqua','#F5FEFC','#22B5A5','#D3F5EF','#DDF1FF','#CFF2E6','#D6F0F7','#E4F8EC','#D9ECFA'],
+['Ocean','#F4FAFD','#2C8FC9','#D6EAF8','#CDF2EA','#DDF0FB','#C8E8F2','#DDF6F0','#CFE0F7'],
+['Seafoam','#F7FEFB','#34B28A','#D6F6E8','#D9F0FA','#E2F8EF','#CDEFF0','#E9F9F2','#DDEBFB'],
+['Ice','#FAFDFF','#5BAFD6','#E3F2FB','#DDF6F1','#EAF5FC','#D5F0F5','#E8F8F4','#E0ECFB']];
+return;
+var box=document.querySelector('.pal'),root=document.documentElement,btns=[];
+function apply(i){var p=P[i],s=root.style;
+s.setProperty('--bg',p[1]);s.setProperty('--accent',p[2]);
+for(var k=1;k<=6;k++)s.setProperty('--c'+k,p[2+k]);
+s.setProperty('--surface','#FFFFFF');s.setProperty('--ink','#2B2250');s.setProperty('--muted','#5E5780');s.setProperty('--line','#E6DEF3');
+btns.forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false')});
+try{localStorage.setItem('pal',i)}catch(e){}}
+P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',p[0]+' palette');
+b.style.background='linear-gradient(135deg,'+p[3]+' 0 33%,'+p[4]+' 33% 66%,'+p[2]+' 66%)';
+b.onclick=function(){apply(i)};box.appendChild(b);btns.push(b)});
+var s=0;try{s=parseInt(localStorage.getItem('pal'))||0}catch(e){}
+apply(s>=0&&s<P.length?s:0);
+})();
+</script>
+<script>
+(function(){var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+els.forEach(function(e){io.observe(e)})})();
+</script>
+<script>
+(function(){
+var E={'Juri Alamri':'جوري البليهشي','Projects':'المشاريع','Diagrams':'الرسومات','Fun facts':'حقائق ممتعة','Skills':'المهارات','Certificates':'الشهادات','Contact':'تواصل',
+'I turn requirements into working systems.':'أحوّل المتطلبات إلى أنظمة تشتغل.','See my projects':'تصفّح مشاريعي','Get in touch':'تواصل معي',
+'How I work on a project':'كيف أشتغل على المشروع','Gather and write the requirements':'أجمع المتطلبات وأكتبها','Model the system in UML':'أمثّل النظام بـ UML','Design the data and workflow':'أصمم البيانات وسير العمل','Check the result against the requirements':'أراجع النتيجة مقابل المتطلبات',
+'About me':'عني','University':'الجامعة','Prince Muqrin bin Abdulaziz University':'جامعة الأمير مقرن بن عبدالعزيز','Major':'التخصص','Software Engineering':'هندسة البرمجيات','Graduation':'التخرج','Location':'الموقع','Al Madinah, Saudi Arabia':'المدينة المنورة، السعودية','Training period':'فترة التدريب','17 Jan to 18 Aug 2027, 500 hours':'من 17 يناير إلى 18 أغسطس 2027، 500 ساعة',
+'Currently working on it':'أشتغل عليه حاليًا','Requirements':'المتطلبات','System analysis':'تحليل النظم','Vision document':'وثيقة الرؤية','Use cases':'حالات الاستخدام','HTML and CSS':'HTML و CSS','Object-oriented design':'التصميم كائني التوجه','Train Reservation System':'نظام حجز القطار',
+'Peek inside our diagrams ✨':'نظرة داخل رسوماتنا ✨','Use case diagram':'مخطط حالات الاستخدام','Class diagram':'مخطط الفئات','🔍 Verify the data':'🔍 تحقق من البيانات','🔐 Login story':'🔐 قصة تسجيل الدخول','🌍 Big picture':'🌍 الصورة الكبيرة','⚡ Two checks at once':'⚡ فحصان في وقت واحد',
+'Purchase request':'طلب شراء','AI checks it':'الذكاء يفحصه','Suppliers':'الموردون','Purchase order':'أمر شراء','Manager approves':'المدير يعتمد','Staff verify':'الموظف يتحقق','Active projects':'مشاريع نشطة','Pending tasks':'مهام معلقة','Team members':'أعضاء الفريق','Data Analysis':'تحليل البيانات','Window':'نافذة','Aisle':'ممر','Exit':'خروج',
+'Employee':'موظف','Staff':'المشتريات','Manager':'مدير','AI Service':'خدمة الذكاء','Create purchase request':'إنشاء طلب شراء','Verify extracted data':'التحقق من البيانات','Compare offers':'مقارنة العروض','Approve or reject':'اعتماد أو رفض','User':'مستخدم','Student':'الطالب','Students':'الطلاب','Faculty':'هيئة التدريس','Admin':'مدير النظام','Admins':'المديرون','Project':'مشروع','Task':'مهمة','Document':'مستند',
+'Upload quotation':'رفع عرض السعر','AI extracts data':'الذكاء يستخرج','Review values':'مراجعة القيم','Fix wrong values':'تصحيح الأخطاء','Confirm':'تأكيد','Verified ✓':'تم التحقق ✓','Login page':'صفحة الدخول','Auth':'المصادقة','Database':'قاعدة البيانات','email, password':'البريد والرمز','validate':'تحقق','query user':'استعلام','user data':'بيانات المستخدم','dashboard 🎉':'اللوحة 🎉','manage tasks':'يديرون المهام','Supervisors':'المشرفون','give feedback':'يقدمون الملاحظات','control access':'يتحكمون بالصلاحيات','Student uploads':'الطالب يرفع','Plagiarism check':'فحص الانتحال','File size check':'فحص الحجم','All passed?':'اجتاز الكل؟','yes':'نعم','no':'لا','Save and notify 🎉':'حفظ وإشعار 🎉','Show errors':'عرض الأخطاء',
+'Data and analysis':'البيانات والتحليل','SQL and MySQL':'SQL و MySQL','Database design':'تصميم قواعد البيانات','Data analysis':'تحليل البيانات','Analysis and design':'التحليل والتصميم','Requirements analysis':'تحليل المتطلبات','Software requirements specification':'وثيقة متطلبات البرمجيات (SRS)','UML diagrams':'مخططات UML','Programming':'البرمجة','Working with others':'العمل مع الآخرين','Analytical thinking and problem solving':'التفكير التحليلي وحل المشكلات','Teamwork and communication':'العمل الجماعي والتواصل','Documentation and organization':'التوثيق والتنظيم','Time management':'إدارة الوقت','Languages':'اللغات','Arabic, native':'العربية، لغة أم','English, good':'الإنجليزية، جيد','December 2023':'ديسمبر 2023','October 2026':'أكتوبر 2026',
+'A few fun facts about me ✨':'حقائق ممتعة عني ✨','Game maker in training':'صانعة ألعاب تحت التدريب','Me and my laptop':'أنا وجهازي','Ruler-straight lines':'خطوط بالمسطرة','Power BI is my playground':'Power BI ملعبي'};
+var P=[['I study Software Engi','أدرس هندسة البرمجيات في جامعة الأمير مقرن. أستمتع بتحليل المشكلات وتنظيم المعلومات وتحويل المتطلبات إلى حلول مرتبة. تشمل دراستي Power BI و SQL و MySQL ومخططات UML وتوثيق متطلبات البرمجيات.'],
+['Software Engineering student looking','طالبة هندسة برمجيات أبحث عن تدريب تعاوني في ذكاء الأعمال أو تحليل البيانات أو تحليل النظم.'],
+['SE491 Capstone, team','مشروع التخرج SE491، عمل جماعي مع فريقي'],
+['My team and I are building','أنا وفريقي نبني نموذجًا أوليًا (MVP) لموقع يتبع المشتريات من طلب الشراء إلى أمر الشراء المعتمد. يساعد الذكاء الاصطناعي في اكتشاف نواقص الطلب ومطابقة الموردين واستخراج بيانات عروض الأسعار. يراجع موظف المشتريات القيم المستخرجة، ويعتمد المدير الاختيار النهائي.'],
+['So far, we have','حتى الآن كتبنا المتطلبات (25 وظيفية و 12 غير وظيفية) ورسمنا مخططات حالات الاستخدام والأنشطة والتسلسل والفئات. نقسم العمل على سبرنتات ونتابعه في Jira. من مساهماتي مخطط حالات الاستخدام ووصفه.'],
+['Student Project Management','نظام إدارة مشاريع الطلاب والتعاون، SE-262، ربيع 2025'],
+['My teammate and I wrote','كتبت أنا وزميلتي وثيقة رؤية لمنصة تساعد الطلاب وهيئة التدريس والإداريين في الجامعة على إدارة المشاريع الأكاديمية والمهام والمستندات والتقارير.'],
+['Together we covered','غطّينا معًا بيان المشكلة وأصحاب المصلحة ومخطط السياق وحالات الاستخدام والمتطلبات ومخططات الفئات والأنشطة والتسلسل، مع نماذج للواجهات بـ HTML و CSS.'],
+['CS112, group project','CS112، مشروع جماعي من أربعة أعضاء، 2024'],
+['My team of four','أنا وفريقي المكوّن من أربعة بنينا تطبيق سطح مكتب بلغة Java وواجهة Swing، يختار فيه المستخدم مقعد نافذة أو ممر ويستلم بطاقة صعود. يستخدم نموذج التذاكر الوراثة، مع تذكرة ضيف وتذكرة رجال أعمال مبنيتين على الصنف الأساسي Ticket.'],
+['AI Procurement OS, simplified','AI Procurement OS، مبسّط ومعاد رسمه من تقرير المشروع.'],
+['SPMCS, simplified','SPMCS، مبسّط ومعاد رسمه من وثيقة الرؤية.'],
+['AI Procurement OS activity','مخطط أنشطة AI Procurement OS. تابع عرض السعر وهو يمشي حتى يتم التحقق منه.'],
+['SPMCS sequence','مخطط تسلسل SPMCS. تابع الرسالة من الطالب إلى قاعدة البيانات وترجع.'],
+['SPMCS context','مخطط سياق SPMCS. كل من يتعامل مع النظام.'],
+['SPMCS activity','مخطط أنشطة SPMCS. تُفحص التقارير بالتوازي قبل حفظها.'],
+['PCAP: Programming','PCAP: أساسيات البرمجة بلغة Python، أكاديمية سيسكو للشبكات'],
+['Introduction to Artificial','ورشة مقدمة في الذكاء الاصطناعي، تحالف المدينة المنورة للذكاء الاصطناعي (MAIA)'],
+['I am applying for','أتقدم لتدريب تعاوني في 2027. راسلني أو تجدني على الإنترنت.'],
+['I want to try designing','أحب أجرّب تصميم الألعاب بـ Unity. وعلى قائمتي: معسكر أو دورة أتعلم فيها بناء خرائط Roblox.'],
+['My laptop comes with','لابتوبي معي في كل مكان، ويتحمل ضغط شغلي بدون شكوى.'],
+['I am picky about','أنا دقيقة بالرسومات. لازم كل خط يكون مرتب كأني رسمته بالمسطرة.'],
+['I love choosing the colors','أحب أختار الألوان وأرتب الداشبورد لين يصير كل شي بمكانه.'],
+['Juri Alamri, Al Madinah','جوري البليهشي، المدينة المنورة، السعودية']];
+var items=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+while((n=w.nextNode())){if(n.parentNode.tagName==='SCRIPT')continue;var t=n.nodeValue.trim();if(!t)continue;var ar=E.hasOwnProperty(t)?E[t]:undefined;
+if(ar===undefined){for(var k=0;k<P.length;k++){if(t.indexOf(P[k][0])===0){ar=P[k][1];break}}}
+if(ar!==undefined)items.push([n,n.nodeValue,ar])}
+var btn=document.getElementById('lang'),root=document.documentElement,title=document.title,tAr='جوري البليهشي | طالبة هندسة برمجيات';
+function set(l){var a=l==='ar';items.forEach(function(i){i[0].nodeValue=a?i[2]:i[1]});root.lang=a?'ar':'en';root.dir=a?'rtl':'ltr';document.title=a?tAr:title;btn.textContent=a?'English':'عربي';try{localStorage.setItem('lang',l)}catch(e){}}
+btn.onclick=function(){set(root.lang==='ar'?'en':'ar')};
+var s='en';try{s=localStorage.getItem('lang')||'en'}catch(e){}
+if(s==='ar')set('ar');
+})();
+</script>
+</body>
+</html>
